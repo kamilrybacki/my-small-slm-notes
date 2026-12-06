@@ -886,5 +886,384 @@
       "Hybrid of Gated DeltaNet and full-attention layers at 4:1 with no positional encoding; context extended to 64k.",
       "Pretrained on 2,000 tokens per non-embedding parameter; intermediate checkpoints and training code are released."
     ]
+  },
+  {
+    "id": "Remek/basal-1.0-1.5B",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text.",
+      "Built on Bielik-1.5B-v3.0-Instruct; first generation of the basal family, inspired by System 1 decision models such as Jev.",
+      "Author-reported Werdykt score 0.660 overall (0.884 on Polish decisions); FP8 and NVFP4 builds are published."
+    ]
+  },
+  {
+    "id": "Remek/basal-1.0-4.5B",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text.",
+      "Built on Bielik-4.5B-v3.0-Instruct; first generation of the basal family.",
+      "Author-reported Werdykt score 0.660 overall (0.884 on Polish decisions); FP8 and NVFP4 builds are published."
+    ]
+  },
+  {
+    "id": "Remek/basal-1.5-mini",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text.",
+      "Built on Bielik-1.5B-v3.0-Instruct and distilled from basal-1.5-max; the fastest model of the basal-1.5 family, aimed at high-volume routing, laptops and small GPUs.",
+      "Author-reported Werdykt score 0.607; GGUF, MLX and FP8 builds are published."
+    ]
+  },
+  {
+    "id": "Remek/basal-1.5-4.5B",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text.",
+      "Built on Bielik-4.5B-v3.0-Instruct; the main model of basal-1.5, pitched as the best balance of accuracy and speed.",
+      "Author-reported Werdykt score 0.721; GGUF, MLX, FP8 and NVFP4 builds are published."
+    ]
+  },
+  {
+    "id": "Remek/basal-1.5-max",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text.",
+      "Built on Bielik-PL-11B-v3.0-Instruct; the largest and most accurate basal-1.5 model, aimed at long documents, judging and hard English decisions.",
+      "Author-reported Werdykt score 0.773; GGUF, MLX, FP8 and NVFP4 builds are published."
+    ]
+  },
+  {
+    "id": "Remek/basal-2.0-mini",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text.",
+      "Built on Bielik-1.5B-v3.0-Instruct and trained further from earlier basal checkpoints with basal-2.0-max as teacher; the fastest basal-2.0 model.",
+      "Author-reported Werdykt score 0.618; GGUF, MLX and FP8 builds are published."
+    ]
+  },
+  {
+    "id": "Remek/basal-2.0-4.5B",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text.",
+      "Built on Bielik-4.5B-v3.0-Instruct; the main basal-2.0 model, trained further from earlier basal checkpoints.",
+      "Author-reported Werdykt score 0.729; GGUF, MLX and FP8 builds are published."
+    ]
+  },
+  {
+    "id": "Remek/basal-2.0-max",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text.",
+      "Built on Bielik-PL-11B-v3.0-Instruct; the most accurate basal-2.0 model.",
+      "Author-reported Werdykt score 0.784; GGUF, MLX and FP8 builds are published."
+    ]
+  },
+  {
+    "id": "Remek/basal-3.0-mini",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model for Polish and English built on Bielik-4.5B-v3.0-Instruct; the small model of the basal-3.0 family.",
+      "Answers typed questions of five kinds: choice, yes/no (noul), score, act and tool, each with a calibrated probability.",
+      "GGUF, MLX and FP8 builds are published, including a one-way GGUF variant."
+    ]
+  },
+  {
+    "id": "Remek/basal-3.0-max",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model for Polish and English built on Bielik-PL-11B-v3.0-Instruct; the large model of the basal-3.0 family.",
+      "Answers typed questions of five kinds: choice, yes/no (noul), score, act and tool, each with a calibrated probability.",
+      "GGUF, MLX and FP8 builds are published, including a one-way GGUF variant."
+    ]
+  },
+  {
+    "id": "Remek/basal-omni-pico",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Smallest basal model: built on Qwen3.5-0.8B-Base (the larger basal-omni models use Gemma 4) and reads text only.",
+      "Trained with the 31B basal-omni-1.0-ultra as teacher; takes the same requests as the larger basal models, in Polish and English.",
+      "Author-reported Werdykt score 0.660; a GGUF build is published."
+    ]
+  },
+  {
+    "id": "Remek/basal-omni-1.0-mini",
+    "modality": "text+image+audio",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Small basal-omni model built on Gemma 4 E4B, for Polish and English decisions.",
+      "Experimental first basal-omni release, trained on text decisions only; it also answers the same questions about images and audio zero-shot through Gemma 4's own encoders.",
+      "Author-reported Werdykt score 0.769; GGUF, MLX and FP8 builds are published."
+    ]
+  },
+  {
+    "id": "Remek/basal-omni-1.0-max",
+    "modality": "text+image+audio",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Large basal-omni model built on Gemma 4 12B, for Polish and English decisions.",
+      "Experimental first basal-omni release, trained on text decisions only; it also answers the same questions about images and audio zero-shot through Gemma 4's own encoders.",
+      "Author-reported Werdykt score 0.823; GGUF, MLX and FP8 builds are published."
+    ]
+  },
+  {
+    "id": "Remek/basal-omni-1.1-max",
+    "modality": "text+image+audio",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Task variant of basal-omni-1.0-max with one short extra round of training on the verify, compress and extract formats of basal 2.1.",
+      "Author-reported Werdykt score 0.821; slightly behind 1.0-max on general decisions, which the card keeps as the default.",
+      "An MLX build is published."
+    ]
+  },
+  {
+    "id": "Remek/basal-omni-2.0-nano",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Smallest basal-omni 2.0 model, built on Gemma 4 E2B.",
+      "Part of basal-omni 2.0 on Google Gemma 4; trained and evaluated on text only, in Polish and English.",
+      "GGUF and MLX builds are published."
+    ]
+  },
+  {
+    "id": "Remek/basal-omni-2.0-mini",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Small basal-omni 2.0 model, built on Gemma 4 E4B; replaces basal-omni-1.0-mini.",
+      "Part of basal-omni 2.0 on Google Gemma 4; trained and evaluated on text only, in Polish and English.",
+      "GGUF and MLX builds are published."
+    ]
+  },
+  {
+    "id": "Remek/basal-omni-2.0-max",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Large basal-omni 2.0 model, built on Gemma 4 12B; follows basal-omni-1.0-max.",
+      "Part of basal-omni 2.0 on Google Gemma 4; trained and evaluated on text only, in Polish and English.",
+      "No quantized builds were listed at the time of checking."
+    ]
+  },
+  {
+    "id": "LiquidAI/d1-3B",
+    "modality": "text+vision",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Liquid AI decision model built on LFM2.5-VL-3B with a SigLIP2 vision encoder; one forward pass, zero output tokens.",
+      "Card reports 48.57 on Decision Index 0.2.1, ahead of every 4B and 9B model listed there, and 8 ms per decision on an RTX 4090.",
+      "32,768-token context; license is Liquid's own, not a standard open license."
+    ]
+  },
+  {
+    "id": "LiquidAI/d1-omni-600M",
+    "modality": "text+vision+audio",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "587M-parameter decision model on LFM2.5-Encoder-350M with a SigLIP2 vision tower and a 17-layer FastConformer audio encoder.",
+      "Takes text, images and up to 30 s of speech in one forward pass; audio was trained on English speaker-to-assistant requests.",
+      "16,384-token context; license is Liquid's own."
+    ]
+  },
+  {
+    "id": "internlm/Intern-Decision-0.8B",
+    "modality": "text+vision",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Multimodal structured decision model from InternLM; Fine-tuned from Qwen3.5-0.8B; takes a state, a schema of named questions and optional images, and returns an answer distribution per question in one forward pass.",
+      "Reads logits at placeholder positions of an answer skeleton and applies probability calibration; it never calls generate().",
+      "The card benchmarks it on Jevbench, Typed Decision, ToolACE, AG News and WildJailBreak against Jev, Laya and SemIf."
+    ]
+  },
+  {
+    "id": "internlm/Intern-Decision-2B",
+    "modality": "text+vision",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Multimodal structured decision model from InternLM; Fine-tuned from Qwen3.5-2B; takes a state, a schema of named questions and optional images, and returns an answer distribution per question in one forward pass.",
+      "Reads logits at placeholder positions of an answer skeleton and applies probability calibration; it never calls generate().",
+      "The card benchmarks it on Jevbench, Typed Decision, ToolACE, AG News and WildJailBreak against Jev, Laya and SemIf."
+    ]
+  },
+  {
+    "id": "internlm/Intern-Decision-4B",
+    "modality": "text+vision",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Multimodal structured decision model from InternLM; Fine-tuned from Qwen3.5-4B; takes a state, a schema of named questions and optional images, and returns an answer distribution per question in one forward pass.",
+      "Reads logits at placeholder positions of an answer skeleton and applies probability calibration; it never calls generate().",
+      "The card benchmarks it on Jevbench, Typed Decision, ToolACE, AG News and WildJailBreak against Jev, Laya and SemIf."
+    ]
+  },
+  {
+    "id": "fastino/GLiNER2.5-Decide",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "classifier",
+    "quick_facts": [
+      "English classification model of the GLiNER2.5 family (the card says 340M parameters; the checkpoint holds 0.49B): label sets are passed at call time, with no prompt template and no generated tokens.",
+      "Card reports 60.2% exact-match accuracy averaged over a 17-domain benchmark, ahead of JevK5 (57.6%) and SemIf Qwen3.5-4B (56.4%).",
+      "Loaded with the gliner2 package; covers intent, routing, sentiment, priority, moderation, urgency and spam."
+    ]
+  },
+  {
+    "id": "fastino/GLiNER2.5-multi-Decide",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "classifier",
+    "quick_facts": [
+      "287M-parameter multilingual classification model of the GLiNER2.5 family; the card recommends it when the text is not English.",
+      "Card reports 56.7% on the English 17-domain benchmark (the English GLiNER2.5-Decide scores 60.2%).",
+      "Label sets are passed at call time; loaded with the gliner2 package."
+    ]
+  },
+  {
+    "id": "fastino/GLiNER2.5-Decide-1B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "classifier",
+    "quick_facts": [
+      "1B-parameter classification model of the GLiNER2.5 family; the card suggests it when the input is multilingual or a smaller English model is wanted.",
+      "Card reports 59.6% exact-match accuracy on the 17-domain English benchmark.",
+      "Label sets are passed at call time; no prompt template and no generated tokens."
+    ]
+  },
+  {
+    "id": "ai-forever/FRIDA-Decisions",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "SberAI decision model for Russian text built on the FRIDA T5 encoder (823M parameters): pick one of K options, place a text on an ordinal scale, answer yes/no or rank candidates.",
+      "Card reports 0.893 on the razvilka benchmark (735 items), against 0.897 for the commercial TypeSafe Jev API (paired McNemar p = 0.84).",
+      "28-34 ms per request on an RTX 5060 Ti; int8 ONNX and MLX builds are mentioned."
+    ]
+  },
+  {
+    "id": "autotrust/AutoTrust-Decider-Mini-9B",
+    "modality": "text+vision",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Qwen3.5-9B based model that returns fast calibrated decisions (System 1) and keeps the base model's generation and reasoning (System 2) in one set of weights.",
+      "Card says its decisions are indistinguishable from the hosted TypeSafe Jev 1.13 by KL and that it can take images (robot arm and computer-use demos).",
+      "Served by a single vLLM engine, routed per request."
+    ]
+  },
+  {
+    "id": "tasksource/tasksource-decider-nano",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "classifier",
+    "quick_facts": [
+      "150M-parameter cross-encoder decision model on ettin-reranker-150m-v1 (ModernBERT-style, 8,192-token context); it returns a probability for every option of choice and noul questions.",
+      "Card reports 19.85 on Decision Index 0.4 Full and calls it first among models under 300M parameters.",
+      "Median 23 ms per request on a shared A30; the state is encoded once and shared across all options through a tree attention mask."
+    ]
+  },
+  {
+    "id": "davanstrien/ocr-decision-0.8b",
+    "modality": "text+vision",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model for OCR pipelines fine-tuned from a 0.8B Qwen3.5 decision checkpoint (OmniJev/OneJev1.6-0.8B): page triage, PDF text-layer auditing and post-OCR verification.",
+      "Scores yes/no and multiple-choice questions over a page image in one forward pass, about 20-27 ms per page on an RTX PRO 6000.",
+      "Can flag blank pages, rotation, tables, handwriting, garbled text layers, hallucinated text and repetition loops."
+    ]
+  },
+  {
+    "id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+    "modality": "audio",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Compact audio decision model: an audio encoder plus a Qwen3.5-0.8B backbone with dedicated decision heads.",
+      "Offers choice, noul (probability that a statement about the audio is true) and score (ordered levels such as audio quality) interfaces; supports streaming inference.",
+      "Licensed CC BY-NC-SA 4.0, so non-commercial use only."
+    ]
+  },
+  {
+    "id": "perplexity-ai/pplx-decider-flash-v1.3",
+    "modality": "text+vision",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Perplexity's small decider on Qwen3.5-4B, distilled from the 27B model of the v1.3 family.",
+      "Request schema supports choice, noul and score questions over text and images; needs a CUDA GPU with about 8.5 GiB for BF16 weights.",
+      "Weights were readable without authentication at the time of checking, although the card still says the repository is private."
+    ]
+  },
+  {
+    "id": "RWKV-Agent-Lab/RWKV7-Decision-2.9B",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model on a recurrent RWKV-7 backbone (full fine-tune of RWKV7-G1l-2.9B): the state is read once and each question continues from a copy of the fixed-size recurrent state.",
+      "Returns a calibrated probability for every option in one pass without generating text; next model in the Jev-style decision series from RWKV-Agent-Lab.",
+      "GGUF builds (F16, Q8_0, Q6_K, Q5_K_M) are listed on the card."
+    ]
+  },
+  {
+    "id": "fabriciocarraro/Martelo-1",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model for Brazilian Portuguese fine-tuned from maritaca-ai/S5-nano; an independent project, not an official Maritaca AI release.",
+      "Card says it leads each of 15 open decision models up to 4B on public Portuguese benchmarks, with paired 95% intervals above zero.",
+      "Reads a text or JSON state and answers choice, yes/no or score questions with calibrated probabilities."
+    ]
+  },
+  {
+    "id": "singularity-layer/Singularity-MARC-0.8B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "router",
+    "quick_facts": [
+      "Qwen3.5-0.8B decision model that picks services for software agents from 2 to 10 candidates across REST, MCP, x402, GraphQL, CLI and other protocols.",
+      "Returns one JSON decision: a single pick, a workflow of several services, abstain, or a clarification request.",
+      "Trained for the White Circle Halo Competition (ft-hf track)."
+    ]
   }
 ]

@@ -1,0 +1,13 @@
+name: basal-omni-pico
+params: 0.75
+kind: decision
+license: apache-2.0
+context_len: 262144
+modality: text
+release_date: 2026-10-22
+url: https://huggingface.co/Remek/basal-omni-pico
+quick_facts:
+  - "Smallest basal model: built on Qwen3.5-0.8B-Base (the larger basal-omni models use Gemma 4) and reads text only."
+  - Trained with the 31B basal-omni-1.0-ultra as teacher; takes the same requests as the larger basal models, in Polish and English.
+  - Author-reported Werdykt score 0.660; a GGUF build is published.
+quant_available: true

@@ -1,0 +1,14 @@
+name: GLiNER2.5-Decide-1B
+params: 1.19
+kind: decision
+decision_role: classifier
+license: apache-2.0
+context_len: unknown
+modality: text
+release_date: 2026-09-24
+url: https://huggingface.co/fastino/GLiNER2.5-Decide-1B
+quick_facts:
+  - 1B-parameter classification model of the GLiNER2.5 family; the card suggests it when the input is multilingual or a smaller English model is wanted.
+  - Card reports 59.6% exact-match accuracy on the 17-domain English benchmark.
+  - Label sets are passed at call time; no prompt template and no generated tokens.
+quant_available: false

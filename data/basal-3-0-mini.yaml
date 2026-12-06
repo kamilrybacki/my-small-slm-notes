@@ -1,0 +1,13 @@
+name: basal-3.0-mini
+params: 4.76
+kind: decision
+license: apache-2.0
+context_len: 32768
+modality: text
+release_date: 2026-11-22
+url: https://huggingface.co/Remek/basal-3.0-mini
+quick_facts:
+  - Decision model for Polish and English built on Bielik-4.5B-v3.0-Instruct; the small model of the basal-3.0 family.
+  - "Answers typed questions of five kinds: choice, yes/no (noul), score, act and tool, each with a calibrated probability."
+  - GGUF, MLX and FP8 builds are published, including a one-way GGUF variant.
+quant_available: true

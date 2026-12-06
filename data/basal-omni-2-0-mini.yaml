@@ -1,0 +1,13 @@
+name: basal-omni-2.0-mini
+params: 7.94
+kind: decision
+license: apache-2.0
+context_len: 131072
+modality: text
+release_date: 2026-11-20
+url: https://huggingface.co/Remek/basal-omni-2.0-mini
+quick_facts:
+  - Small basal-omni 2.0 model, built on Gemma 4 E4B; replaces basal-omni-1.0-mini.
+  - Part of basal-omni 2.0 on Google Gemma 4; trained and evaluated on text only, in Polish and English.
+  - GGUF and MLX builds are published.
+quant_available: true

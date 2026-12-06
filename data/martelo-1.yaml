@@ -1,0 +1,13 @@
+name: Martelo-1
+params: 4.21
+kind: decision
+license: apache-2.0
+context_len: 262144
+modality: text
+release_date: 2026-12-02
+url: https://huggingface.co/fabriciocarraro/Martelo-1
+quick_facts:
+  - Decision model for Brazilian Portuguese fine-tuned from maritaca-ai/S5-nano; an independent project, not an official Maritaca AI release.
+  - Card says it leads each of 15 open decision models up to 4B on public Portuguese benchmarks, with paired 95% intervals above zero.
+  - Reads a text or JSON state and answers choice, yes/no or score questions with calibrated probabilities.
+quant_available: false

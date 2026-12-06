@@ -1,0 +1,14 @@
+name: tasksource-decider-nano
+params: 0.15
+kind: decision
+decision_role: classifier
+license: apache-2.0
+context_len: 7999
+modality: text
+release_date: 2026-09-28
+url: https://huggingface.co/tasksource/tasksource-decider-nano
+quick_facts:
+  - 150M-parameter cross-encoder decision model on ettin-reranker-150m-v1 (ModernBERT-style, 8,192-token context); it returns a probability for every option of choice and noul questions.
+  - Card reports 19.85 on Decision Index 0.4 Full and calls it first among models under 300M parameters.
+  - Median 23 ms per request on a shared A30; the state is encoded once and shared across all options through a tree attention mask.
+quant_available: false

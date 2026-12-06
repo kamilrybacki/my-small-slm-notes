@@ -1,0 +1,13 @@
+name: RWKV7-Decision-2.9B
+params: 2.95
+kind: decision
+license: apache-2.0
+context_len: unknown
+modality: text
+release_date: 2026-12-02
+url: https://huggingface.co/RWKV-Agent-Lab/RWKV7-Decision-2.9B
+quick_facts:
+  - "Decision model on a recurrent RWKV-7 backbone (full fine-tune of RWKV7-G1l-2.9B): the state is read once and each question continues from a copy of the fixed-size recurrent state."
+  - Returns a calibrated probability for every option in one pass without generating text; next model in the Jev-style decision series from RWKV-Agent-Lab.
+  - GGUF builds (F16, Q8_0, Q6_K, Q5_K_M) are listed on the card.
+quant_available: true

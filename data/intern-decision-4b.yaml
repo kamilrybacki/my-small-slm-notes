@@ -1,0 +1,13 @@
+name: Intern-Decision-4B
+params: 4.54
+kind: decision
+license: apache-2.0
+context_len: 262144
+modality: text+vision
+release_date: 2026-09-26
+url: https://huggingface.co/internlm/Intern-Decision-4B
+quick_facts:
+  - Multimodal structured decision model from InternLM; Fine-tuned from Qwen3.5-4B; takes a state, a schema of named questions and optional images, and returns an answer distribution per question in one forward pass.
+  - Reads logits at placeholder positions of an answer skeleton and applies probability calibration; it never calls generate().
+  - The card benchmarks it on Jevbench, Typed Decision, ToolACE, AG News and WildJailBreak against Jev, Laya and SemIf.
+quant_available: false

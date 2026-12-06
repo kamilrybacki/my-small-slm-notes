@@ -1,0 +1,13 @@
+name: basal-1.5-4.5B
+params: 4.76
+kind: decision
+license: apache-2.0
+context_len: 32768
+modality: text
+release_date: 2026-10-02
+url: https://huggingface.co/Remek/basal-1.5-4.5B
+quick_facts:
+  - "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text."
+  - Built on Bielik-4.5B-v3.0-Instruct; the main model of basal-1.5, pitched as the best balance of accuracy and speed.
+  - Author-reported Werdykt score 0.721; GGUF, MLX, FP8 and NVFP4 builds are published.
+quant_available: true

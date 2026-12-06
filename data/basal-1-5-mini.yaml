@@ -1,0 +1,13 @@
+name: basal-1.5-mini
+params: 1.6
+kind: decision
+license: apache-2.0
+context_len: 8192
+modality: text
+release_date: 2026-10-03
+url: https://huggingface.co/Remek/basal-1.5-mini
+quick_facts:
+  - "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text."
+  - Built on Bielik-1.5B-v3.0-Instruct and distilled from basal-1.5-max; the fastest model of the basal-1.5 family, aimed at high-volume routing, laptops and small GPUs.
+  - Author-reported Werdykt score 0.607; GGUF, MLX and FP8 builds are published.
+quant_available: true

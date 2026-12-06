@@ -1,0 +1,13 @@
+name: basal-1.0-1.5B
+params: 1.6
+kind: decision
+license: apache-2.0
+context_len: 8192
+modality: text
+release_date: 2026-09-26
+url: https://huggingface.co/Remek/basal-1.0-1.5B
+quick_facts:
+  - "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text."
+  - Built on Bielik-1.5B-v3.0-Instruct; first generation of the basal family, inspired by System 1 decision models such as Jev.
+  - Author-reported Werdykt score 0.660 overall (0.884 on Polish decisions); FP8 and NVFP4 builds are published.
+quant_available: true

@@ -1,0 +1,13 @@
+name: pplx-decider-flash-v1.3
+params: 4.54
+kind: decision
+license: apache-2.0
+context_len: 262144
+modality: text+vision
+release_date: 2026-11-09
+url: https://huggingface.co/perplexity-ai/pplx-decider-flash-v1.3
+quick_facts:
+  - Perplexity's small decider on Qwen3.5-4B, distilled from the 27B model of the v1.3 family.
+  - Request schema supports choice, noul and score questions over text and images; needs a CUDA GPU with about 8.5 GiB for BF16 weights.
+  - Weights were readable without authentication at the time of checking, although the card still says the repository is private.
+quant_available: false

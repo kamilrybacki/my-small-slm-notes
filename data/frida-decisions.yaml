@@ -1,0 +1,13 @@
+name: FRIDA-Decisions
+params: 0.82
+kind: decision
+license: mit
+context_len: unknown
+modality: text
+release_date: 2026-10-02
+url: https://huggingface.co/ai-forever/FRIDA-Decisions
+quick_facts:
+  - "SberAI decision model for Russian text built on the FRIDA T5 encoder (823M parameters): pick one of K options, place a text on an ordinal scale, answer yes/no or rank candidates."
+  - Card reports 0.893 on the razvilka benchmark (735 items), against 0.897 for the commercial TypeSafe Jev API (paired McNemar p = 0.84).
+  - 28-34 ms per request on an RTX 5060 Ti; int8 ONNX and MLX builds are mentioned.
+quant_available: true

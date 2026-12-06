@@ -1,0 +1,13 @@
+name: d1-omni-600M
+params: 0.59
+kind: decision
+license: other
+context_len: 128000
+modality: text+vision+audio
+release_date: 2026-10-05
+url: https://huggingface.co/LiquidAI/d1-omni-600M
+quick_facts:
+  - 587M-parameter decision model on LFM2.5-Encoder-350M with a SigLIP2 vision tower and a 17-layer FastConformer audio encoder.
+  - Takes text, images and up to 30 s of speech in one forward pass; audio was trained on English speaker-to-assistant requests.
+  - 16,384-token context; license is Liquid's own.
+quant_available: false

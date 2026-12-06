@@ -1,0 +1,13 @@
+name: basal-2.0-max
+params: 11.17
+kind: decision
+license: apache-2.0
+context_len: 32768
+modality: text
+release_date: 2026-10-12
+url: https://huggingface.co/Remek/basal-2.0-max
+quick_facts:
+  - "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text."
+  - Built on Bielik-PL-11B-v3.0-Instruct; the most accurate basal-2.0 model.
+  - Author-reported Werdykt score 0.784; GGUF, MLX and FP8 builds are published.
+quant_available: true

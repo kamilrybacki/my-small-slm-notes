@@ -1,0 +1,14 @@
+name: Singularity-MARC-0.8B
+params: 0.75
+kind: decision
+decision_role: router
+license: apache-2.0
+context_len: 262144
+modality: text
+release_date: 2026-12-04
+url: https://huggingface.co/singularity-layer/Singularity-MARC-0.8B
+quick_facts:
+  - Qwen3.5-0.8B decision model that picks services for software agents from 2 to 10 candidates across REST, MCP, x402, GraphQL, CLI and other protocols.
+  - "Returns one JSON decision: a single pick, a workflow of several services, abstain, or a clarification request."
+  - Trained for the White Circle Halo Competition (ft-hf track).
+quant_available: false

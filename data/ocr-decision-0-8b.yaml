@@ -1,0 +1,13 @@
+name: ocr-decision-0.8b
+params: 0.85
+kind: decision
+license: apache-2.0
+context_len: 262144
+modality: text+vision
+release_date: 2026-11-29
+url: https://huggingface.co/davanstrien/ocr-decision-0.8b
+quick_facts:
+  - "Decision model for OCR pipelines fine-tuned from a 0.8B Qwen3.5 decision checkpoint (OmniJev/OneJev1.6-0.8B): page triage, PDF text-layer auditing and post-OCR verification."
+  - Scores yes/no and multiple-choice questions over a page image in one forward pass, about 20-27 ms per page on an RTX PRO 6000.
+  - Can flag blank pages, rotation, tables, handwriting, garbled text layers, hallucinated text and repetition loops.
+quant_available: false

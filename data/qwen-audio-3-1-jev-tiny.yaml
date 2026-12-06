@@ -1,0 +1,13 @@
+name: Qwen-Audio-3.1-Jev-Tiny
+params: 0.93
+kind: decision
+license: cc-by-nc-sa-4.0
+context_len: 262144
+modality: audio
+release_date: 2026-11-30
+url: https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny
+quick_facts:
+  - "Compact audio decision model: an audio encoder plus a Qwen3.5-0.8B backbone with dedicated decision heads."
+  - Offers choice, noul (probability that a statement about the audio is true) and score (ordered levels such as audio quality) interfaces; supports streaming inference.
+  - Licensed CC BY-NC-SA 4.0, so non-commercial use only.
+quant_available: false

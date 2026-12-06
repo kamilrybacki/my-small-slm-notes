@@ -1,0 +1,13 @@
+name: basal-omni-1.1-max
+params: 11.96
+kind: decision
+license: apache-2.0
+context_len: 262144
+modality: text+image+audio
+release_date: 2026-10-15
+url: https://huggingface.co/Remek/basal-omni-1.1-max
+quick_facts:
+  - Task variant of basal-omni-1.0-max with one short extra round of training on the verify, compress and extract formats of basal 2.1.
+  - Author-reported Werdykt score 0.821; slightly behind 1.0-max on general decisions, which the card keeps as the default.
+  - An MLX build is published.
+quant_available: true

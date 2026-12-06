@@ -1,0 +1,13 @@
+name: basal-2.0-4.5B
+params: 4.76
+kind: decision
+license: apache-2.0
+context_len: 32768
+modality: text
+release_date: 2026-10-12
+url: https://huggingface.co/Remek/basal-2.0-4.5B
+quick_facts:
+  - "Decision model for Polish and English: reads a state and returns a calibrated probability for each allowed answer in one forward pass, without generating text."
+  - Built on Bielik-4.5B-v3.0-Instruct; the main basal-2.0 model, trained further from earlier basal checkpoints.
+  - Author-reported Werdykt score 0.729; GGUF, MLX and FP8 builds are published.
+quant_available: true

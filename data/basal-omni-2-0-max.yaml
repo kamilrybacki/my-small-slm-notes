@@ -1,0 +1,13 @@
+name: basal-omni-2.0-max
+params: 11.96
+kind: decision
+license: apache-2.0
+context_len: 262144
+modality: text
+release_date: 2026-11-27
+url: https://huggingface.co/Remek/basal-omni-2.0-max
+quick_facts:
+  - Large basal-omni 2.0 model, built on Gemma 4 12B; follows basal-omni-1.0-max.
+  - Part of basal-omni 2.0 on Google Gemma 4; trained and evaluated on text only, in Polish and English.
+  - No quantized builds were listed at the time of checking.
+quant_available: false

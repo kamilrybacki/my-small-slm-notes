@@ -1,0 +1,14 @@
+name: GLiNER2.5-multi-Decide
+params: 0.29
+kind: decision
+decision_role: classifier
+license: apache-2.0
+context_len: unknown
+modality: text
+release_date: 2026-09-24
+url: https://huggingface.co/fastino/GLiNER2.5-multi-Decide
+quick_facts:
+  - 287M-parameter multilingual classification model of the GLiNER2.5 family; the card recommends it when the text is not English.
+  - Card reports 56.7% on the English 17-domain benchmark (the English GLiNER2.5-Decide scores 60.2%).
+  - Label sets are passed at call time; loaded with the gliner2 package.
+quant_available: false

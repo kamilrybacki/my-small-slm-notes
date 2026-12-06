@@ -1,0 +1,13 @@
+name: basal-omni-1.0-max
+params: 11.96
+kind: decision
+license: apache-2.0
+context_len: 262144
+modality: text+image+audio
+release_date: 2026-10-10
+url: https://huggingface.co/Remek/basal-omni-1.0-max
+quick_facts:
+  - Large basal-omni model built on Gemma 4 12B, for Polish and English decisions.
+  - Experimental first basal-omni release, trained on text decisions only; it also answers the same questions about images and audio zero-shot through Gemma 4's own encoders.
+  - Author-reported Werdykt score 0.823; GGUF, MLX and FP8 builds are published.
+quant_available: true
