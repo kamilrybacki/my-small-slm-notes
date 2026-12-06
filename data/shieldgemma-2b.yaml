@@ -1,5 +1,7 @@
 name: shieldgemma-2b
 params: 2.61
+kind: decision
+decision_role: guard
 license: gemma
 context_len: unknown
 modality: text

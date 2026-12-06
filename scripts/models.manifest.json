@@ -254,7 +254,9 @@
     "quick_facts": [
       "Fine-tuned Llama-3.2-1B classifier for prompt and response safety.",
       "Meta releases a pruned and quantized 1B variant for mobile deployment."
-    ]
+    ],
+    "kind": "decision",
+    "decision_role": "guard"
   },
   {
     "id": "meta-llama/Llama-Guard-3-8B",
@@ -263,7 +265,9 @@
     "quick_facts": [
       "Fine-tuned Llama-3.1-8B classifier for prompt and response safety.",
       "Meta provides an official INT8 version."
-    ]
+    ],
+    "kind": "decision",
+    "decision_role": "guard"
   },
   {
     "id": "google/shieldgemma-2b",
@@ -272,7 +276,9 @@
     "quick_facts": [
       "Gemma-2-based safety moderator for four harm categories.",
       "Designed to moderate human inputs, model outputs, or both."
-    ]
+    ],
+    "kind": "decision",
+    "decision_role": "guard"
   },
   {
     "id": "meta-llama/Prompt-Guard-86M",
@@ -281,7 +287,9 @@
     "quick_facts": [
       "Prompt-injection and jailbreak classifier based on multilingual mDeBERTa-v3-base.",
       "Meta documents a 512-token context window and 86M backbone."
-    ]
+    ],
+    "kind": "decision",
+    "decision_role": "guard"
   },
   {
     "id": "openai/whisper-tiny",

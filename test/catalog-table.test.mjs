@@ -14,7 +14,7 @@ test('generated catalog exposes an accessible sortable model table', () => {
   assert.match(html, /<section class="catalog-table"[^>]*aria-labelledby="catalog-table-h"/);
   assert.match(html, /<table/);
   assert.match(html, /<caption>Sortable catalog of all models<\/caption>/);
-  for (const column of ['Model', 'Released', 'Parameters', 'Active', 'Context', 'License', 'Modality', 'Quant']) {
+  for (const column of ['Model', 'Released', 'Parameters', 'Active', 'Context', 'License', 'Modality', 'Kind', 'Quant']) {
     assert.match(html, new RegExp(`>${column}<`));
   }
   assert.match(html, /data-sort="release_date"/);

@@ -74,9 +74,23 @@
       "items": { "type": "string", "minLength": 1 },
       "description": "Optional. Personal usage — projects/infra where this model is used."
     },
+    "kind": {
+      "enum": ["slm", "decision"],
+      "description": "OPTIONAL, default 'slm'. 'decision' = small model whose job is to decide (classify, route, judge, guard) rather than chat/generate."
+    },
+    "decision_role": {
+      "enum": ["classifier", "router", "judge", "reward", "guard"],
+      "description": "OPTIONAL. Only valid when kind is 'decision'."
+    },
     "quant_available": {
       "type": "boolean",
       "description": "Whether quantized builds (GGUF/AWQ/etc.) exist."
+    }
+  },
+  "dependentSchemas": {
+    "decision_role": {
+      "properties": { "kind": { "const": "decision" } },
+      "required": ["kind"]
     }
   }
 }

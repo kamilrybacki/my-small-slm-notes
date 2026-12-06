@@ -27,3 +27,13 @@ test('every data file matches slug(name) and buckets cleanly', () => {
     assert.ok(Array.isArray(doc.quick_facts) && doc.quick_facts.length > 0, `${f}: quick_facts list required`);
   }
 });
+
+test('kind / decision_role are consistent: decision_role only on kind=decision', () => {
+  for (const f of files) {
+    const doc = parse(readFileSync(join(DATA_DIR, f), 'utf8'));
+    if (doc.kind !== undefined) assert.ok(['slm', 'decision'].includes(doc.kind), `${f}: bad kind`);
+    if (doc.decision_role !== undefined) {
+      assert.equal(doc.kind, 'decision', `${f}: decision_role requires kind: decision`);
+    }
+  }
+});
