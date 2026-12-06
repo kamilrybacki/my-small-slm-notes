@@ -1,0 +1,12 @@
+name: LFM3-1.7B
+params: 1.73
+license: other
+context_len: 262144
+modality: text
+release_date: 2026-10-23
+url: https://huggingface.co/LiquidAI/LFM3-1.7B
+quick_facts:
+  - Post-trained for agentic harnesses such as Hermes Agent, Pi and OpenClaw; 256K-token context.
+  - "Tri-hybrid architecture: 24 layers with 13 gated short convolutions, 5 sliding-window attention and 6 global attention."
+  - About 1 GB of memory at 4-bit precision; 16 languages including Polish.
+quant_available: true

@@ -1,0 +1,12 @@
+name: Raon-1-nano
+params: 3.53
+license: apache-2.0
+context_len: 262144
+modality: text
+release_date: 2026-10-29
+url: https://huggingface.co/KRAFTON/Raon-1-nano
+quick_facts:
+  - Dense model with 1.5B effective parameters (3.1B total including a 1.5B per-layer embedding table).
+  - Korean and English instruction following and tool calling; native 262,144-token context.
+  - Released under Apache 2.0 with GGUF, MLX and LiteRT-LM formats.
+quant_available: true

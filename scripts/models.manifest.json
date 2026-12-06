@@ -617,5 +617,274 @@
       "8.79B Apache-2.0 reasoning and tool-calling model with 128K native context and a documented 512K extension.",
       "The official IBM card documents downloadable Transformers weights and positions the Granite family for compact deployment."
     ]
+  },
+  {
+    "id": "t-tech/T-Decision-1-0.8B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model: given a context and questions, it picks one option, answers yes/no with a probability, or scores a response on a rubric.",
+      "Fine-tuned from Qwen3.5-0.8B; trained for Russian and English.",
+      "Part of a five-size T-Decision-1 family that shares one input and output format."
+    ]
+  },
+  {
+    "id": "t-tech/T-Decision-1-2B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model: given a context and questions, it picks one option, answers yes/no with a probability, or scores a response on a rubric.",
+      "Fine-tuned from Qwen3.5-2B; trained for Russian and English.",
+      "Part of a five-size T-Decision-1 family that shares one input and output format."
+    ]
+  },
+  {
+    "id": "t-tech/T-Decision-1-4B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model: given a context and questions, it picks one option, answers yes/no with a probability, or scores a response on a rubric.",
+      "Fine-tuned from Qwen3.5-4B; trained for Russian and English.",
+      "Part of a five-size T-Decision-1 family that shares one input and output format."
+    ]
+  },
+  {
+    "id": "t-tech/T-Decision-1-9B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model: given a context and questions, it picks one option, answers yes/no with a probability, or scores a response on a rubric.",
+      "Fine-tuned from Qwen3.5-9B; trained for Russian and English.",
+      "Part of a five-size T-Decision-1 family that shares one input and output format."
+    ]
+  },
+  {
+    "id": "Valen-Team/Valen-Decision-1.5-0.8B",
+    "modality": "text+vision+video",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model: one forward pass returns probabilities for predicate (yes/no), choice and score questions, plus a box for each bbox question.",
+      "Built on Qwen3.5-0.8B with block-bidirectional attention and a bounding-box grounding head.",
+      "Handles text, images and video; training data is not public."
+    ]
+  },
+  {
+    "id": "Valen-Team/Valen-Decision-1.5-2B",
+    "modality": "text+vision+video",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model: one forward pass returns probabilities for predicate (yes/no), choice and score questions, plus a box for each bbox question.",
+      "Built on Qwen3.5-2B with block-bidirectional attention and a bounding-box grounding head.",
+      "Handles text, images and video; training data is not public."
+    ]
+  },
+  {
+    "id": "Valen-Team/Valen-Decision-1.5-4B",
+    "modality": "text+vision+video",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model: one forward pass returns probabilities for predicate (yes/no), choice and score questions, plus a box for each bbox question.",
+      "Built on Qwen3.5-4B with block-bidirectional attention and a bounding-box grounding head.",
+      "Handles text, images and video; training data is not public."
+    ]
+  },
+  {
+    "id": "Valen-Team/Valen-Decision-1.5-9B",
+    "modality": "text+vision+video",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Decision model: one forward pass returns probabilities for predicate (yes/no), choice and score questions, plus a box for each bbox question.",
+      "Built on Qwen3.5-9B with block-bidirectional attention and a bounding-box grounding head.",
+      "Handles text, images and video; training data is not public."
+    ]
+  },
+  {
+    "id": "ai-forever/FRIDA-Decisions-V2-1.8B",
+    "modality": "text+vision",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "16-layer dense BF16 decision model with a vision encoder, built on Qwen3.5-2B.",
+      "Scores candidate answers against a shared text or image input in Russian or English: choice, ordinal scoring, yes/no and ranking.",
+      "Aimed at latency-sensitive routing, triage, classification and reranking; the card recommends vLLM with the FRIDA-Decisions V2 plugin."
+    ]
+  },
+  {
+    "id": "LiquidAI/d1-2B",
+    "modality": "text+vision+video",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Liquid AI decision model for text, pictures and video, derived from LFM3-VL-2B.",
+      "Returns a decision (choice, yes/no probability or score) in a single forward pass without generating tokens.",
+      "128K context; the card reports 5.7 ms per decision on an H100."
+    ]
+  },
+  {
+    "id": "LiquidAI/d1-Omni-2B",
+    "modality": "text+vision+audio",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "Omni variant of Liquid AI's d1 decision model, derived from LFM3-Omni-2B.",
+      "Takes text, pictures and audio as input and returns a decision instead of generated text."
+    ]
+  },
+  {
+    "id": "LiquidAI/LFM3-1.7B",
+    "modality": "text",
+    "quant_available": true,
+    "quick_facts": [
+      "Post-trained for agentic harnesses such as Hermes Agent, Pi and OpenClaw; 256K-token context.",
+      "Tri-hybrid architecture: 24 layers with 13 gated short convolutions, 5 sliding-window attention and 6 global attention.",
+      "About 1 GB of memory at 4-bit precision; 16 languages including Polish."
+    ]
+  },
+  {
+    "id": "LiquidAI/LFM3-1.7B-Base",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "Pre-trained base checkpoint of LFM3-1.7B, intended for fine-tuning on a single GPU.",
+      "Same tri-hybrid architecture and 256K context as the post-trained model."
+    ]
+  },
+  {
+    "id": "microsoft/Aion-1.0-Instruct-2.3B",
+    "modality": "text",
+    "quant_available": true,
+    "quick_facts": [
+      "Microsoft Windows Applied Sciences SLM for on-device text and operating-system use cases; MIT license.",
+      "Eight languages: English, German, Spanish, Portuguese, Italian, French, Chinese, Japanese.",
+      "Published unquantized first; the card says quantized versions will follow and lists ONNX and GGUF."
+    ]
+  },
+  {
+    "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+    "modality": "text",
+    "quant_available": true,
+    "quick_facts": [
+      "Post-trained from Gemma 4 E2B by NVIDIA for multi-turn tool use, instruction following and input grounding.",
+      "Aimed at low-memory, low-TTFT local voice and device assistants; this is the full-precision BF16 release.",
+      "The card mentions a Q4_K quantized release."
+    ]
+  },
+  {
+    "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+    "modality": "text",
+    "quant_available": true,
+    "quick_facts": [
+      "Post-trained from Gemma 4 E4B by NVIDIA (7.99B stored parameters including per-layer embeddings; 4B is the effective size); larger sibling of Nemotron-3.5-Bolt-E2B.",
+      "Same focus on tool use, instruction following and input grounding for local assistants; BF16 release."
+    ]
+  },
+  {
+    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "Looped (latent-recurrent) normalized-GPT that reapplies a shared block of layers to spend more compute per token.",
+      "Interleaves sliding-window and full-attention layers; context up to 256K tokens; English only.",
+      "BF16 release dated 16 October 2026 per the card."
+    ]
+  },
+  {
+    "id": "KRAFTON/Raon-1-nano",
+    "modality": "text",
+    "quant_available": true,
+    "quick_facts": [
+      "Dense model with 1.5B effective parameters (3.1B total including a 1.5B per-layer embedding table).",
+      "Korean and English instruction following and tool calling; native 262,144-token context.",
+      "Released under Apache 2.0 with GGUF, MLX and LiteRT-LM formats."
+    ]
+  },
+  {
+    "id": "OVHaiLLM/Olala-v1.0-mini-7A1B",
+    "modality": "text",
+    "quant_available": false,
+    "active_params": 1.0,
+    "quick_facts": [
+      "Hybrid Mamba-3 / attention mixture-of-experts reasoning model with about 1B active parameters per token.",
+      "Only 7 of its 36 layers keep a KV cache; four reasoning-effort levels; trained with RL for tool use.",
+      "Trained on 12.8T tokens on European supercomputers (JUPITER, Jean Zay, MeluXina); Apache 2.0."
+    ]
+  },
+  {
+    "id": "allenai/DR-Tulu2-4B",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "Fully open dense 4B Deep Research agent built on Qwen3.5-4B from Ai2.",
+      "Answers over multiple turns by searching, reading documents and reasoning; trained in simulated local search environments.",
+      "Ai2 reports state-of-the-art results among open Deep Research agents on 9 of 10 benchmarks."
+    ]
+  },
+  {
+    "id": "ai-forever/OrbitLM-1.8B-Thinking",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "Looped language model: one stack of 24 layers is applied four times, with an exit gate after each pass.",
+      "1.86B parameters, 5.24B applied per generated token; trained from scratch on 1.5T English and Russian tokens, then RL on math and code.",
+      "Supports tool calling; Apache 2.0."
+    ]
+  },
+  {
+    "id": "allenai/olmicro-275m-base",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "Part of Ai2's fully open Olmicro suite of five base models from 275M to 2.7B parameters.",
+      "Hybrid of Gated DeltaNet and full-attention layers at 4:1 with no positional encoding; context extended to 64k.",
+      "Pretrained on 2,000 tokens per non-embedding parameter; intermediate checkpoints and training code are released."
+    ]
+  },
+  {
+    "id": "allenai/olmicro-450m-base",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "Part of Ai2's fully open Olmicro suite of five base models from 275M to 2.7B parameters.",
+      "Hybrid of Gated DeltaNet and full-attention layers at 4:1 with no positional encoding; context extended to 64k.",
+      "Pretrained on 2,000 tokens per non-embedding parameter; intermediate checkpoints and training code are released."
+    ]
+  },
+  {
+    "id": "allenai/olmicro-810m-base",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "Part of Ai2's fully open Olmicro suite of five base models from 275M to 2.7B parameters.",
+      "Hybrid of Gated DeltaNet and full-attention layers at 4:1 with no positional encoding; context extended to 64k.",
+      "Pretrained on 2,000 tokens per non-embedding parameter; intermediate checkpoints and training code are released."
+    ]
+  },
+  {
+    "id": "allenai/olmicro-1.4b-base",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "Part of Ai2's fully open Olmicro suite of five base models from 275M to 2.7B parameters.",
+      "Hybrid of Gated DeltaNet and full-attention layers at 4:1 with no positional encoding; context extended to 64k.",
+      "Pretrained on 2,000 tokens per non-embedding parameter; intermediate checkpoints and training code are released."
+    ]
+  },
+  {
+    "id": "allenai/olmicro-2.7b-base",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "Part of Ai2's fully open Olmicro suite of five base models from 275M to 2.7B parameters.",
+      "Hybrid of Gated DeltaNet and full-attention layers at 4:1 with no positional encoding; context extended to 64k.",
+      "Pretrained on 2,000 tokens per non-embedding parameter; intermediate checkpoints and training code are released."
+    ]
   }
 ]

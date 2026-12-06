@@ -1,0 +1,12 @@
+name: NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16
+params: 3.98
+license: other
+context_len: 262144
+modality: text
+release_date: 2026-10-16
+url: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16
+quick_facts:
+  - Looped (latent-recurrent) normalized-GPT that reapplies a shared block of layers to spend more compute per token.
+  - Interleaves sliding-window and full-attention layers; context up to 256K tokens; English only.
+  - BF16 release dated 16 October 2026 per the card.
+quant_available: false

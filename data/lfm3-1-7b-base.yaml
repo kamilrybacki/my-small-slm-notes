@@ -1,0 +1,11 @@
+name: LFM3-1.7B-Base
+params: 1.73
+license: other
+context_len: 262144
+modality: text
+release_date: 2026-10-26
+url: https://huggingface.co/LiquidAI/LFM3-1.7B-Base
+quick_facts:
+  - Pre-trained base checkpoint of LFM3-1.7B, intended for fine-tuning on a single GPU.
+  - Same tri-hybrid architecture and 256K context as the post-trained model.
+quant_available: false

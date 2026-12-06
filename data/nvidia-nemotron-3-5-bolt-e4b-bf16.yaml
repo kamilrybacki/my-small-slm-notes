@@ -1,0 +1,11 @@
+name: NVIDIA-Nemotron-3.5-Bolt-E4B-BF16
+params: 8
+license: other
+context_len: 65536
+modality: text
+release_date: 2026-10-05
+url: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16
+quick_facts:
+  - Post-trained from Gemma 4 E4B by NVIDIA (7.99B stored parameters including per-layer embeddings; 4B is the effective size); larger sibling of Nemotron-3.5-Bolt-E2B.
+  - Same focus on tool use, instruction following and input grounding for local assistants; BF16 release.
+quant_available: true

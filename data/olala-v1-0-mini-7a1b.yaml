@@ -1,0 +1,13 @@
+name: Olala-v1.0-mini-7A1B
+params: 6.77
+active_params: 1
+license: apache-2.0
+context_len: 100000
+modality: text
+release_date: 2026-10-30
+url: https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B
+quick_facts:
+  - Hybrid Mamba-3 / attention mixture-of-experts reasoning model with about 1B active parameters per token.
+  - Only 7 of its 36 layers keep a KV cache; four reasoning-effort levels; trained with RL for tool use.
+  - Trained on 12.8T tokens on European supercomputers (JUPITER, Jean Zay, MeluXina); Apache 2.0.
+quant_available: false

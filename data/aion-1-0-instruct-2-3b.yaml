@@ -1,0 +1,12 @@
+name: Aion-1.0-Instruct-2.3B
+params: 2.29
+license: mit
+context_len: 32768
+modality: text
+release_date: 2026-11-18
+url: https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+quick_facts:
+  - Microsoft Windows Applied Sciences SLM for on-device text and operating-system use cases; MIT license.
+  - "Eight languages: English, German, Spanish, Portuguese, Italian, French, Chinese, Japanese."
+  - Published unquantized first; the card says quantized versions will follow and lists ONNX and GGUF.
+quant_available: true

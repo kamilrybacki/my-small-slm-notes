@@ -1,0 +1,12 @@
+name: OrbitLM-1.8B-Thinking
+params: 1.86
+license: apache-2.0
+context_len: 32768
+modality: text
+release_date: 2026-11-17
+url: https://huggingface.co/ai-forever/OrbitLM-1.8B-Thinking
+quick_facts:
+  - "Looped language model: one stack of 24 layers is applied four times, with an exit gate after each pass."
+  - 1.86B parameters, 5.24B applied per generated token; trained from scratch on 1.5T English and Russian tokens, then RL on math and code.
+  - Supports tool calling; Apache 2.0.
+quant_available: false

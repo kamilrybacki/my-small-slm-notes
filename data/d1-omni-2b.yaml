@@ -1,0 +1,12 @@
+name: d1-Omni-2B
+params: 2.17
+kind: decision
+license: other
+context_len: 128000
+modality: text+vision+audio
+release_date: 2026-10-24
+url: https://huggingface.co/LiquidAI/d1-Omni-2B
+quick_facts:
+  - Omni variant of Liquid AI's d1 decision model, derived from LFM3-Omni-2B.
+  - Takes text, pictures and audio as input and returns a decision instead of generated text.
+quant_available: false

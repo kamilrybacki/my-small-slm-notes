@@ -1,0 +1,12 @@
+name: DR-Tulu2-4B
+params: 4.54
+license: apache-2.0
+context_len: 262144
+modality: text
+release_date: 2026-11-30
+url: https://huggingface.co/allenai/DR-Tulu2-4B
+quick_facts:
+  - Fully open dense 4B Deep Research agent built on Qwen3.5-4B from Ai2.
+  - Answers over multiple turns by searching, reading documents and reasoning; trained in simulated local search environments.
+  - Ai2 reports state-of-the-art results among open Deep Research agents on 9 of 10 benchmarks.
+quant_available: false

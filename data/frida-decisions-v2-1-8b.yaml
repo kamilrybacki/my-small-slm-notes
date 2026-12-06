@@ -1,0 +1,13 @@
+name: FRIDA-Decisions-V2-1.8B
+params: 1.76
+kind: decision
+license: apache-2.0
+context_len: unknown
+modality: text+vision
+release_date: 2026-11-27
+url: https://huggingface.co/ai-forever/FRIDA-Decisions-V2-1.8B
+quick_facts:
+  - 16-layer dense BF16 decision model with a vision encoder, built on Qwen3.5-2B.
+  - "Scores candidate answers against a shared text or image input in Russian or English: choice, ordinal scoring, yes/no and ranking."
+  - Aimed at latency-sensitive routing, triage, classification and reranking; the card recommends vLLM with the FRIDA-Decisions V2 plugin.
+quant_available: false

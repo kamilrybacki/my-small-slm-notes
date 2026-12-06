@@ -1,0 +1,12 @@
+name: NVIDIA-Nemotron-3.5-Bolt-E2B-BF16
+params: 5.12
+license: other
+context_len: 131072
+modality: text
+release_date: 2026-11-18
+url: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16
+quick_facts:
+  - Post-trained from Gemma 4 E2B by NVIDIA for multi-turn tool use, instruction following and input grounding.
+  - Aimed at low-memory, low-TTFT local voice and device assistants; this is the full-precision BF16 release.
+  - The card mentions a Q4_K quantized release.
+quant_available: true

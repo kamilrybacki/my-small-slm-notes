@@ -1,0 +1,13 @@
+name: Valen-Decision-1.5-4B
+params: 4.55
+kind: decision
+license: apache-2.0
+context_len: 262144
+modality: text+vision+video
+release_date: 2026-11-04
+url: https://huggingface.co/Valen-Team/Valen-Decision-1.5-4B
+quick_facts:
+  - "Decision model: one forward pass returns probabilities for predicate (yes/no), choice and score questions, plus a box for each bbox question."
+  - Built on Qwen3.5-4B with block-bidirectional attention and a bounding-box grounding head.
+  - Handles text, images and video; training data is not public.
+quant_available: false

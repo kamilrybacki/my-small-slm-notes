@@ -1,0 +1,12 @@
+name: olmicro-2.7b-base
+params: 2.69
+license: apache-2.0
+context_len: 65536
+modality: text
+release_date: 2026-11-15
+url: https://huggingface.co/allenai/olmicro-2.7b-base
+quick_facts:
+  - Part of Ai2's fully open Olmicro suite of five base models from 275M to 2.7B parameters.
+  - Hybrid of Gated DeltaNet and full-attention layers at 4:1 with no positional encoding; context extended to 64k.
+  - Pretrained on 2,000 tokens per non-embedding parameter; intermediate checkpoints and training code are released.
+quant_available: false

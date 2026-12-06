@@ -1,0 +1,13 @@
+name: T-Decision-1-9B
+params: 9.41
+kind: decision
+license: apache-2.0
+context_len: 262144
+modality: text
+release_date: 2026-11-30
+url: https://huggingface.co/t-tech/T-Decision-1-9B
+quick_facts:
+  - "Decision model: given a context and questions, it picks one option, answers yes/no with a probability, or scores a response on a rubric."
+  - Fine-tuned from Qwen3.5-9B; trained for Russian and English.
+  - Part of a five-size T-Decision-1 family that shares one input and output format.
+quant_available: false

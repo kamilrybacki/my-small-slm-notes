@@ -1,0 +1,13 @@
+name: d1-2B
+params: 1.92
+kind: decision
+license: other
+context_len: 128000
+modality: text+vision+video
+release_date: 2026-10-24
+url: https://huggingface.co/LiquidAI/d1-2B
+quick_facts:
+  - Liquid AI decision model for text, pictures and video, derived from LFM3-VL-2B.
+  - Returns a decision (choice, yes/no probability or score) in a single forward pass without generating tokens.
+  - 128K context; the card reports 5.7 ms per decision on an H100.
+quant_available: false
