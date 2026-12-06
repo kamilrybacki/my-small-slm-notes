@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// HuggingFace-grounded data writer. THIS is the tool Hermes runs: it never
+// HuggingFace-grounded data writer. THIS is the tool the curation agent runs: it never
 // free-recalls params/license/context/date — it reads them from the HF API and
 // the model's config.json, then writes one conforming data/<slug>.yaml per model.
 //
