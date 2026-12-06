@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Validation gate. Runs in CI on every PR and on hermes/** pushes.
+// Validation gate. Runs in CI on every PR and on main pushes.
 // FAILS the build (exit 1) on any hard violation. Advisory near-duplicate
 // warnings are printed but NEVER fail the build.
 //
