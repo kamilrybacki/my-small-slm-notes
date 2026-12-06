@@ -3,7 +3,7 @@
 // free-recalls params/license/context/date — it reads them from the HF API and
 // the model's config.json, then writes one conforming data/<slug>.yaml per model.
 //
-// Curated fields (quick_facts, my_experience, modality, quant_available, active_params) come from
+// Curated fields (quick_facts, my_experience, modality, quant_available, active_params, kind, decision_role) come from
 // scripts/models.manifest.json. Load-bearing facts come from HF.
 //
 // Usage:
@@ -65,6 +65,9 @@ function toEntry(id, curated, facts) {
     name,
     params: facts.params,
     ...(curated.active_params ? { active_params: curated.active_params } : {}),
+    ...(curated.kind === 'decision'
+      ? { kind: 'decision', ...(curated.decision_role ? { decision_role: curated.decision_role } : {}) }
+      : {}),
     license: facts.license,
     context_len: facts.context_len,
     modality: curated.modality || 'text',

@@ -1,5 +1,7 @@
 name: Llama-Guard-3-8B
 params: 8.03
+kind: decision
+decision_role: guard
 license: llama3.1
 context_len: unknown
 modality: text

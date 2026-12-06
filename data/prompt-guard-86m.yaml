@@ -1,5 +1,7 @@
 name: Prompt-Guard-86M
 params: 0.28
+kind: decision
+decision_role: guard
 license: llama3.1
 context_len: unknown
 modality: text

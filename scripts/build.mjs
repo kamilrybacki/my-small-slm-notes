@@ -72,6 +72,9 @@ function sortValue(v) {
   return v === 'unknown' || v === undefined || v === null ? '' : String(v);
 }
 
+const kindOf = (m) => (m.kind === 'decision' ? 'decision' : 'slm');
+const kindLabel = (m) => (kindOf(m) === 'decision' ? `decision${m.decision_role ? ` · ${m.decision_role}` : ''}` : 'SLM');
+
 function catalogTable(models) {
   const rows = [...models]
     .sort((a, b) => sortValue(b.release_date).localeCompare(sortValue(a.release_date)) || a.name.localeCompare(b.name))
@@ -80,7 +83,7 @@ function catalogTable(models) {
       const active = fmtParams(m.active_params);
       const context = fmtCtx(m.context_len);
       const quant = m.quant_available ? 'Yes' : 'No';
-      return `<tr data-name="${esc(sortValue(m.name))}" data-release_date="${esc(sortValue(m.release_date))}" data-params="${esc(sortValue(m.params))}" data-active_params="${esc(sortValue(m.active_params))}" data-context_len="${esc(sortValue(m.context_len))}" data-license="${esc(sortValue(m.license))}" data-modality="${esc(sortValue(m.modality))}" data-quant_available="${m.quant_available ? '1' : '0'}">
+      return `<tr data-name="${esc(sortValue(m.name))}" data-release_date="${esc(sortValue(m.release_date))}" data-params="${esc(sortValue(m.params))}" data-active_params="${esc(sortValue(m.active_params))}" data-context_len="${esc(sortValue(m.context_len))}" data-license="${esc(sortValue(m.license))}" data-modality="${esc(sortValue(m.modality))}" data-kind="${esc(kindLabel(m))}" data-quant_available="${m.quant_available ? '1' : '0'}">
   <td class="model"><a href="${esc(m.url)}" rel="noopener noreferrer" target="_blank">${esc(m.name)}</a></td>
   <td>${fmtDate(m.release_date)}</td>
   <td>${params}</td>
@@ -88,6 +91,7 @@ function catalogTable(models) {
   <td>${context}</td>
   <td>${esc(m.license)}</td>
   <td>${esc(m.modality)}</td>
+  <td>${esc(kindLabel(m))}</td>
   <td>${quant}</td>
 </tr>`;
     })
@@ -112,6 +116,7 @@ function catalogTable(models) {
         ${header('Context', 'context_len')}
         ${header('License', 'license')}
         ${header('Modality', 'modality')}
+        ${header('Kind', 'kind')}
         ${header('Quant', 'quant_available')}
       </tr></thead>
       <tbody>${rows}</tbody>
@@ -136,6 +141,7 @@ function card(m, n) {
     <dl class="spec">
       <div class="spec-row"><dt>params</dt><dd>${params}</dd></div>
       <div class="spec-row"><dt>modality &middot; ctx</dt><dd>${esc(m.modality)} &middot; ${fmtCtx(m.context_len)}</dd></div>
+      <div class="spec-row"><dt>kind</dt><dd>${esc(kindLabel(m))}</dd></div>
       <div class="spec-row"><dt>license &middot; quant</dt><dd>${esc(m.license)} &middot; ${quant}</dd></div>
     </dl>
     ${factBlock(m.quick_facts, 'Quick facts', 'qf')}
@@ -175,7 +181,7 @@ function page(groups, total) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>my-small-slm-notes</title>
-<meta name="description" content="A curated field guide to small language models, grouped by size class.">
+<meta name="description" content="A curated field guide to small language models and small decision models, grouped by size class.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
@@ -188,7 +194,7 @@ function page(groups, total) {
   <p class="kicker">A field guide, not a leaderboard</p>
   <h1>my-small-slm-notes</h1>
   <div class="top-sub">
-    <p class="top-note">Curated notes on small language models, grouped by size class.</p>
+    <p class="top-note">Curated notes on small language models and small decision models (classifiers, routers, judges, guards), grouped by size class.</p>
     <p class="top-count"><strong>${total}</strong> specimens &middot; one YAML each</p>
   </div>
   <nav class="nav" aria-label="Size classes">
