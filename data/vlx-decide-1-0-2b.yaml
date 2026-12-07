@@ -1,0 +1,13 @@
+name: VLX-Decide-1.0-2B
+params: 2.21
+kind: decision
+license: other
+context_len: 262144
+modality: text+vision+video
+release_date: 2026-11-29
+url: https://huggingface.co/omlab/VLX-Decide-1.0-2B
+quick_facts:
+  - "System One multimodal decision model from OmAI Lab: scores supplied candidates (choice), binary verification (noul) and ordinal assessment (score) from text, JSON state, images or video, using a Mixture of Readouts head."
+  - Loaded via Transformers AutoModel with trust_remote_code and called with model.decide(); needs a CUDA environment per the card.
+  - "License is the custom OmAI Model License v1.0 (HF license field: other); read it before commercial use. A 27B sibling (VLX-Decide-1.0-27B) exists but is above 15B."
+quant_available: false

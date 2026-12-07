@@ -1,0 +1,12 @@
+name: Molmo3-4B
+params: 4.88
+license: apache-2.0
+context_len: 16384
+modality: text+vision+video
+release_date: 2026-11-24
+url: https://huggingface.co/allenai/Molmo3-4B
+quick_facts:
+  - "Ai2 fully open vision-language model (4B, built on Qwen/Qwen3-4B-Instruct-2507) focused on spatial and 3D understanding: 2D and 3D grounding, depth and surface normal estimation, affordance pointing, embodied reasoning."
+  - Also handles images, video and multi-image QA, captioning, counting and video pointing and tracking; keeps the general abilities of Molmo2.
+  - Trained on public third-party datasets plus new datasets Ai2 says it will release; needs the Ai2 code and vLLM fork for best use per the card.
+quant_available: false

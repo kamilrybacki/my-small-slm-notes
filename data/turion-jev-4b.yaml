@@ -1,0 +1,13 @@
+name: turion-jev-4b
+params: 4.21
+kind: decision
+license: apache-2.0
+context_len: 262144
+modality: text
+release_date: 2026-11-21
+url: https://huggingface.co/turion-ai/turion-jev-4b
+quick_facts:
+  - "Turion AI decision model fine-tuned from Qwen/Qwen3.5-4B: takes a state plus typed questions (multiple choice, yes/no, 0-5 score) and returns a probability for every option from a single forward pass, without generating text."
+  - Card reports Decision Index public index (0.3 suite, estimated from a stratified sample of 4,214 requests) 51.2, Proxy Full on the authors' held-out sets 80.42, median request time 86 ms on one NVIDIA H200.
+  - GGUF builds exist in turion-ai/turion-jev-4b-GGUF (llama.cpp) and an MLX 4-bit build for some sizes; small sibling of the 31B Turion Jev (not listed here, above 15B).
+quant_available: true

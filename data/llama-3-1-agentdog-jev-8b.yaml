@@ -1,0 +1,15 @@
+name: Llama-3.1-AgentDoG-Jev-8B
+params: 8.03
+kind: decision
+decision_role: guard
+license: llama3.1
+context_len: 131072
+modality: text
+release_date: 2026-11-29
+url: https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-8B
+quick_facts:
+  - "AgentDoG-Jev binary variant (8B) from Shanghai AI Laboratory: judges whether an agent trajectory is safe or unsafe with one decision field in one forward pass."
+  - Derived from AI45Research/AgentDoG1.5-Llama-3.1-8B (AgentDoG 1.5 guard); outputs are re-expressed as a structured decision schema and read from candidate-label logits at mapped decision positions, with no text generation.
+  - Card warns that plain autoregressive generate() is not equivalent; use the supplied inference.py with decision_token_map.json. Part of the AgentDoG2 family (taxonomy of 18 risk sources, 21 failure modes, 11 harms; ATBench-Pro benchmark).
+  - Llama 3.1 backbone (8.03B per hf-sync); license field on HF is llama3.1 (Llama 3.1 Community License), not Apache.
+quant_available: false

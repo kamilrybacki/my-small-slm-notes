@@ -1,0 +1,14 @@
+name: AgentDoG-Jev-FG-Qwen3.5-2B
+params: 1.88
+kind: decision
+decision_role: guard
+license: apache-2.0
+context_len: 262144
+modality: text
+release_date: 2026-11-29
+url: https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B
+quick_facts:
+  - "AgentDoG-Jev fine-grained variant (2B) from Shanghai AI Laboratory: diagnoses an agent trajectory with three decision fields (ATBench-Pro labels) in one forward pass."
+  - Derived from AI45Research/AgentDoG1.5-FG-Qwen3.5-2B (AgentDoG 1.5 guard); outputs are re-expressed as a structured decision schema and read from candidate-label logits at mapped decision positions, with no text generation.
+  - Card warns that plain autoregressive generate() is not equivalent; use the supplied inference.py with decision_token_map.json. Part of the AgentDoG2 family (taxonomy of 18 risk sources, 21 failure modes, 11 harms; ATBench-Pro benchmark).
+quant_available: false

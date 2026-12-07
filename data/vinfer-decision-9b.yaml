@@ -1,0 +1,13 @@
+name: vInfer-Decision-9B
+params: 9.08
+kind: decision
+license: apache-2.0
+context_len: 262144
+modality: text
+release_date: 2026-11-27
+url: https://huggingface.co/vInfer-ai/vInfer-Decision-9B
+quick_facts:
+  - "General decision model on a Qwen3.5 backbone (hybrid Gated DeltaNet plus attention): reads text or JSON plus plain-language questions and returns calibrated probabilities per answer option in one forward pass, no text generation."
+  - "Question types: yes/no (noul), multiple choice up to 52 options (choice), rating 0-9 (score). Runs through Transformers with trust_remote_code or a patched SGLang build."
+  - Base for vInfer-Guard-9B; the Guard FP8 and NVFP4 builds are separate quantized repos.
+quant_available: false

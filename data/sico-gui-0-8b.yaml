@@ -1,0 +1,12 @@
+name: Sico-GUI-0.8B
+params: 0.85
+license: mit
+context_len: 262144
+modality: text+vision
+release_date: 2026-12-04
+url: https://huggingface.co/microsoft/Sico-GUI-0.8B
+quick_facts:
+  - Microsoft Sico multimodal GUI agent for Android (0.8B), fine-tuned from Qwen3.5-0.8B over seven rounds of data-model co-evolution.
+  - Takes a user task, the current screenshot and summaries of earlier steps; outputs a reasoning block, a step summary and one XML-tagged tool call with a JSON action (tap, type, scroll, navigate, answer).
+  - Card lists 262,144 token context and a training period of October to November 2026; MIT license.
+quant_available: false

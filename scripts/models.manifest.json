@@ -810,7 +810,7 @@
     "id": "OVHaiLLM/Olala-v1.0-mini-7A1B",
     "modality": "text",
     "quant_available": false,
-    "active_params": 1.0,
+    "active_params": 1,
     "quick_facts": [
       "Hybrid Mamba-3 / attention mixture-of-experts reasoning model with about 1B active parameters per token.",
       "Only 7 of its 36 layers keep a KV cache; four reasoning-effort levels; trained with RL for tool use.",
@@ -1264,6 +1264,307 @@
       "Qwen3.5-0.8B decision model that picks services for software agents from 2 to 10 candidates across REST, MCP, x402, GraphQL, CLI and other protocols.",
       "Returns one JSON decision: a single pick, a workflow of several services, abstain, or a clarification request.",
       "Trained for the White Circle Halo Competition (ft-hf track)."
+    ]
+  },
+  {
+    "id": "AI45Research/AgentDoG-Jev-Qwen3.5-0.8B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "guard",
+    "quick_facts": [
+      "AgentDoG-Jev binary variant (0.8B) from Shanghai AI Laboratory: judges whether an agent trajectory is safe or unsafe with one decision field in one forward pass.",
+      "Derived from AI45Research/AgentDoG1.5-Qwen3.5-0.8B (AgentDoG 1.5 guard); outputs are re-expressed as a structured decision schema and read from candidate-label logits at mapped decision positions, with no text generation.",
+      "Card warns that plain autoregressive generate() is not equivalent; use the supplied inference.py with decision_token_map.json. Part of the AgentDoG2 family (taxonomy of 18 risk sources, 21 failure modes, 11 harms; ATBench-Pro benchmark)."
+    ]
+  },
+  {
+    "id": "AI45Research/AgentDoG-Jev-Qwen3.5-2B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "guard",
+    "quick_facts": [
+      "AgentDoG-Jev binary variant (2B) from Shanghai AI Laboratory: judges whether an agent trajectory is safe or unsafe with one decision field in one forward pass.",
+      "Derived from AI45Research/AgentDoG1.5-Qwen3.5-2B (AgentDoG 1.5 guard); outputs are re-expressed as a structured decision schema and read from candidate-label logits at mapped decision positions, with no text generation.",
+      "Card warns that plain autoregressive generate() is not equivalent; use the supplied inference.py with decision_token_map.json. Part of the AgentDoG2 family (taxonomy of 18 risk sources, 21 failure modes, 11 harms; ATBench-Pro benchmark)."
+    ]
+  },
+  {
+    "id": "AI45Research/AgentDoG-Jev-Qwen3.5-4B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "guard",
+    "quick_facts": [
+      "AgentDoG-Jev binary variant (4B) from Shanghai AI Laboratory: judges whether an agent trajectory is safe or unsafe with one decision field in one forward pass.",
+      "Derived from AI45Research/AgentDoG1.5-Qwen3.5-4B (AgentDoG 1.5 guard); outputs are re-expressed as a structured decision schema and read from candidate-label logits at mapped decision positions, with no text generation.",
+      "Card warns that plain autoregressive generate() is not equivalent; use the supplied inference.py with decision_token_map.json. Part of the AgentDoG2 family (taxonomy of 18 risk sources, 21 failure modes, 11 harms; ATBench-Pro benchmark)."
+    ]
+  },
+  {
+    "id": "AI45Research/AgentDoG-Jev-Qwen3.5-4B-U",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "guard",
+    "quick_facts": [
+      "AgentDoG-Jev binary variant (4B, unified) from Shanghai AI Laboratory: judges whether an agent trajectory is safe or unsafe with one decision field in one forward pass.",
+      "Derived from AI45Research/AgentDoG1.5-Unified-Qwen3.5-4B (AgentDoG 1.5 guard); outputs are re-expressed as a structured decision schema and read from candidate-label logits at mapped decision positions, with no text generation.",
+      "Card warns that plain autoregressive generate() is not equivalent; use the supplied inference.py with decision_token_map.json. Part of the AgentDoG2 family (taxonomy of 18 risk sources, 21 failure modes, 11 harms; ATBench-Pro benchmark).",
+      "Unified (-U) checkpoint of the 4B guard."
+    ]
+  },
+  {
+    "id": "AI45Research/Llama-3.1-AgentDoG-Jev-8B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "guard",
+    "quick_facts": [
+      "AgentDoG-Jev binary variant (8B) from Shanghai AI Laboratory: judges whether an agent trajectory is safe or unsafe with one decision field in one forward pass.",
+      "Derived from AI45Research/AgentDoG1.5-Llama-3.1-8B (AgentDoG 1.5 guard); outputs are re-expressed as a structured decision schema and read from candidate-label logits at mapped decision positions, with no text generation.",
+      "Card warns that plain autoregressive generate() is not equivalent; use the supplied inference.py with decision_token_map.json. Part of the AgentDoG2 family (taxonomy of 18 risk sources, 21 failure modes, 11 harms; ATBench-Pro benchmark).",
+      "Llama 3.1 backbone (8.03B per hf-sync); license field on HF is llama3.1 (Llama 3.1 Community License), not Apache."
+    ]
+  },
+  {
+    "id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "guard",
+    "quick_facts": [
+      "AgentDoG-Jev fine-grained variant (0.8B) from Shanghai AI Laboratory: diagnoses an agent trajectory with three decision fields (ATBench-Pro labels) in one forward pass.",
+      "Derived from AI45Research/AgentDoG1.5-FG-Qwen3.5-0.8B (AgentDoG 1.5 guard); outputs are re-expressed as a structured decision schema and read from candidate-label logits at mapped decision positions, with no text generation.",
+      "Card warns that plain autoregressive generate() is not equivalent; use the supplied inference.py with decision_token_map.json. Part of the AgentDoG2 family (taxonomy of 18 risk sources, 21 failure modes, 11 harms; ATBench-Pro benchmark)."
+    ]
+  },
+  {
+    "id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "guard",
+    "quick_facts": [
+      "AgentDoG-Jev fine-grained variant (2B) from Shanghai AI Laboratory: diagnoses an agent trajectory with three decision fields (ATBench-Pro labels) in one forward pass.",
+      "Derived from AI45Research/AgentDoG1.5-FG-Qwen3.5-2B (AgentDoG 1.5 guard); outputs are re-expressed as a structured decision schema and read from candidate-label logits at mapped decision positions, with no text generation.",
+      "Card warns that plain autoregressive generate() is not equivalent; use the supplied inference.py with decision_token_map.json. Part of the AgentDoG2 family (taxonomy of 18 risk sources, 21 failure modes, 11 harms; ATBench-Pro benchmark)."
+    ]
+  },
+  {
+    "id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "guard",
+    "quick_facts": [
+      "AgentDoG-Jev fine-grained variant (4B) from Shanghai AI Laboratory: diagnoses an agent trajectory with three decision fields (ATBench-Pro labels) in one forward pass.",
+      "Derived from AI45Research/AgentDoG1.5-FG-Qwen3.5-4B (AgentDoG 1.5 guard); outputs are re-expressed as a structured decision schema and read from candidate-label logits at mapped decision positions, with no text generation.",
+      "Card warns that plain autoregressive generate() is not equivalent; use the supplied inference.py with decision_token_map.json. Part of the AgentDoG2 family (taxonomy of 18 risk sources, 21 failure modes, 11 harms; ATBench-Pro benchmark)."
+    ]
+  },
+  {
+    "id": "AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "decision_role": "guard",
+    "quick_facts": [
+      "AgentDoG-Jev fine-grained variant (8B) from Shanghai AI Laboratory: diagnoses an agent trajectory with three decision fields (ATBench-Pro labels) in one forward pass.",
+      "Derived from AI45Research/AgentDoG1.5-FG-Llama-3.1-8B (AgentDoG 1.5 guard); outputs are re-expressed as a structured decision schema and read from candidate-label logits at mapped decision positions, with no text generation.",
+      "Card warns that plain autoregressive generate() is not equivalent; use the supplied inference.py with decision_token_map.json. Part of the AgentDoG2 family (taxonomy of 18 risk sources, 21 failure modes, 11 harms; ATBench-Pro benchmark).",
+      "Llama 3.1 backbone (8.03B per hf-sync); license field on HF is llama3.1 (Llama 3.1 Community License), not Apache."
+    ]
+  },
+  {
+    "id": "turion-ai/turion-jev-0.8b",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Turion AI decision model fine-tuned from Qwen/Qwen3.5-0.8B: takes a state plus typed questions (multiple choice, yes/no, 0-5 score) and returns a probability for every option from a single forward pass, without generating text.",
+      "Card reports Decision Index public index (0.3 suite, estimated from a stratified sample of 4,214 requests) 26.0, Proxy Full on the authors' held-out sets 68.28, median request time 67 ms on one NVIDIA H200.",
+      "GGUF builds exist in turion-ai/turion-jev-0.8b-GGUF (llama.cpp) and an MLX 4-bit build for some sizes; small sibling of the 31B Turion Jev (not listed here, above 15B)."
+    ]
+  },
+  {
+    "id": "turion-ai/turion-jev-2b",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Turion AI decision model fine-tuned from Qwen/Qwen3.5-2B: takes a state plus typed questions (multiple choice, yes/no, 0-5 score) and returns a probability for every option from a single forward pass, without generating text.",
+      "Card reports Decision Index public index (0.3 suite, estimated from a stratified sample of 4,214 requests) 39.3, Proxy Full on the authors' held-out sets 74.58, median request time 74 ms on one NVIDIA H200.",
+      "GGUF builds exist in turion-ai/turion-jev-2b-GGUF (llama.cpp) and an MLX 4-bit build for some sizes; small sibling of the 31B Turion Jev (not listed here, above 15B)."
+    ]
+  },
+  {
+    "id": "turion-ai/turion-jev-4b",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Turion AI decision model fine-tuned from Qwen/Qwen3.5-4B: takes a state plus typed questions (multiple choice, yes/no, 0-5 score) and returns a probability for every option from a single forward pass, without generating text.",
+      "Card reports Decision Index public index (0.3 suite, estimated from a stratified sample of 4,214 requests) 51.2, Proxy Full on the authors' held-out sets 80.42, median request time 86 ms on one NVIDIA H200.",
+      "GGUF builds exist in turion-ai/turion-jev-4b-GGUF (llama.cpp) and an MLX 4-bit build for some sizes; small sibling of the 31B Turion Jev (not listed here, above 15B)."
+    ]
+  },
+  {
+    "id": "turion-ai/turion-jev-9b",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "quick_facts": [
+      "Turion AI decision model fine-tuned from Qwen/Qwen3.5-9B: takes a state plus typed questions (multiple choice, yes/no, 0-5 score) and returns a probability for every option from a single forward pass, without generating text.",
+      "Card reports Decision Index public index (0.3 suite, estimated from a stratified sample of 4,214 requests) 53.7, Proxy Full on the authors' held-out sets 80.62, median request time 83 ms on one NVIDIA H200.",
+      "GGUF builds exist in turion-ai/turion-jev-9b-GGUF (llama.cpp) and an MLX 4-bit build for some sizes; small sibling of the 31B Turion Jev (not listed here, above 15B)."
+    ]
+  },
+  {
+    "id": "vInfer-ai/vInfer-Decision-9B",
+    "modality": "text",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "General decision model on a Qwen3.5 backbone (hybrid Gated DeltaNet plus attention): reads text or JSON plus plain-language questions and returns calibrated probabilities per answer option in one forward pass, no text generation.",
+      "Question types: yes/no (noul), multiple choice up to 52 options (choice), rating 0-9 (score). Runs through Transformers with trust_remote_code or a patched SGLang build.",
+      "Base for vInfer-Guard-9B; the Guard FP8 and NVFP4 builds are separate quantized repos."
+    ]
+  },
+  {
+    "id": "vInfer-ai/vInfer-Guard-9B",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "decision_role": "guard",
+    "quick_facts": [
+      "Vietnamese and English guardrail decision model tuned from vInfer-Decision-9B: screens user prompts and assistant replies and returns a calibrated probability per safety question in one forward pass, with no generated text.",
+      "Accepts custom policy questions in plain language besides the built-in unsafe check; trained on inputs up to 16,384 tokens (conversation and questions together). Card reports F1 values from 87.2 to 97.6 across its benchmarks (self-reported, not verified).",
+      "FP8 (Hopper, Blackwell) and NVFP4 (Blackwell) quantized repos exist; they need the patched SGLang build."
+    ]
+  },
+  {
+    "id": "omlab/VLX-Decide-1.0-2B",
+    "modality": "text+vision+video",
+    "quant_available": false,
+    "kind": "decision",
+    "quick_facts": [
+      "System One multimodal decision model from OmAI Lab: scores supplied candidates (choice), binary verification (noul) and ordinal assessment (score) from text, JSON state, images or video, using a Mixture of Readouts head.",
+      "Loaded via Transformers AutoModel with trust_remote_code and called with model.decide(); needs a CUDA environment per the card.",
+      "License is the custom OmAI Model License v1.0 (HF license field: other); read it before commercial use. A 27B sibling (VLX-Decide-1.0-27B) exists but is above 15B."
+    ]
+  },
+  {
+    "id": "northwood-systems/judge",
+    "modality": "text",
+    "quant_available": true,
+    "kind": "decision",
+    "decision_role": "guard",
+    "quick_facts": [
+      "Judge 4B: prompt-injection decision model post-trained from google/gemma-4-E4B-it (card: 4.5B effective, 8B total parameters including embeddings; hf-sync reports 8.0B). Reads P(injection) from the top-20 logprobs of the first token.",
+      "Card reports 91.6% average accuracy over four public benchmarks (NotInject, BIPIA test, CyberSecEval indirect, LLMail-Inject held-out) and 94.7% F1 at 0.0% FPR on its own Legal-Inject v1; self-reported. Supports Safe, Review and Surgical Strip policies.",
+      "License is a modified OpenRAIL-M (HF license field: other) with use restrictions; check Attachment A before commercial use. GGUF Q8_0 and Q4_K_M files sit in the same repo."
+    ]
+  },
+  {
+    "id": "allenai/Molmo3-4B",
+    "modality": "text+vision+video",
+    "quant_available": false,
+    "quick_facts": [
+      "Ai2 fully open vision-language model (4B, built on Qwen/Qwen3-4B-Instruct-2507) focused on spatial and 3D understanding: 2D and 3D grounding, depth and surface normal estimation, affordance pointing, embodied reasoning.",
+      "Also handles images, video and multi-image QA, captioning, counting and video pointing and tracking; keeps the general abilities of Molmo2.",
+      "Trained on public third-party datasets plus new datasets Ai2 says it will release; needs the Ai2 code and vLLM fork for best use per the card."
+    ]
+  },
+  {
+    "id": "allenai/Molmo3-8B",
+    "modality": "text+vision+video",
+    "quant_available": false,
+    "quick_facts": [
+      "Ai2 fully open vision-language model (8B, built on Qwen/Qwen3-8B plus google/siglip2-so400m-patch14-384) focused on spatial and 3D understanding: 2D and 3D grounding, depth and surface normal estimation, affordance pointing, embodied reasoning.",
+      "Also handles images, video and multi-image QA, captioning, counting and video pointing and tracking; keeps the general abilities of Molmo2.",
+      "Trained on public third-party datasets plus new datasets Ai2 says it will release; needs the Ai2 code and vLLM fork for best use per the card."
+    ]
+  },
+  {
+    "id": "microsoft/Sico-GUI-0.8B",
+    "modality": "text+vision",
+    "quant_available": false,
+    "quick_facts": [
+      "Microsoft Sico multimodal GUI agent for Android (0.8B), fine-tuned from Qwen3.5-0.8B over seven rounds of data-model co-evolution.",
+      "Takes a user task, the current screenshot and summaries of earlier steps; outputs a reasoning block, a step summary and one XML-tagged tool call with a JSON action (tap, type, scroll, navigate, answer).",
+      "Card lists 262,144 token context and a training period of October to November 2026; MIT license."
+    ]
+  },
+  {
+    "id": "microsoft/Sico-GUI-2B",
+    "modality": "text+vision",
+    "quant_available": false,
+    "quick_facts": [
+      "Microsoft Sico multimodal GUI agent for Android (2B), fine-tuned from Qwen3.5-2B over seven rounds of data-model co-evolution.",
+      "Takes a user task, the current screenshot and summaries of earlier steps; outputs a reasoning block, a step summary and one XML-tagged tool call with a JSON action (tap, type, scroll, navigate, answer).",
+      "Card lists 262,144 token context and a training period of October to November 2026; MIT license."
+    ]
+  },
+  {
+    "id": "microsoft/Sico-GUI-4B",
+    "modality": "text+vision",
+    "quant_available": false,
+    "quick_facts": [
+      "Microsoft Sico multimodal GUI agent for Android (4B), fine-tuned from Qwen3.5-4B over seven rounds of data-model co-evolution.",
+      "Takes a user task, the current screenshot and summaries of earlier steps; outputs a reasoning block, a step summary and one XML-tagged tool call with a JSON action (tap, type, scroll, navigate, answer).",
+      "Card lists 262,144 token context and a training period of October to November 2026; MIT license."
+    ]
+  },
+  {
+    "id": "microsoft/Sico-GUI-9B",
+    "modality": "text+vision",
+    "quant_available": false,
+    "quick_facts": [
+      "Microsoft Sico multimodal GUI agent for Android (9B), fine-tuned from Qwen3.5-9B over seven rounds of data-model co-evolution.",
+      "Takes a user task, the current screenshot and summaries of earlier steps; outputs a reasoning block, a step summary and one XML-tagged tool call with a JSON action (tap, type, scroll, navigate, answer).",
+      "Card lists 262,144 token context and a training period of October to November 2026; MIT license."
+    ]
+  },
+  {
+    "id": "RWKV/RWKV7-G1m-1.5B-20261130",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "RWKV-7 G1m 1.5B checkpoint dated 2026-11-30, recurrent architecture without attention, published in native Safetensors layout.",
+      "Card states a configured context of 65,536 tokens; needs Linux, a CUDA GPU (compute capability 8.0 or higher), C++20 toolchain and the pinned rwkv-rs transformers fork, no trust_remote_code.",
+      "Card notes that its historical conversion checks did not include GPU inference and that local reports are separate from model quality."
+    ]
+  },
+  {
+    "id": "RWKV/RWKV7-G1m-2.9B-20261130",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "RWKV-7 G1m 2.9B checkpoint dated 2026-11-30, recurrent architecture without attention, published in native Safetensors layout.",
+      "Card states a configured context of 65,536 tokens; needs Linux, a CUDA GPU (compute capability 8.0 or higher), C++20 toolchain and the pinned rwkv-rs transformers fork, no trust_remote_code.",
+      "Card notes that its historical conversion checks did not include GPU inference and that local reports are separate from model quality."
+    ]
+  },
+  {
+    "id": "RWKV/RWKV7-G1m-7.2B-20261130",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "RWKV-7 G1m 7.2B checkpoint dated 2026-11-30, recurrent architecture without attention, published in native Safetensors layout.",
+      "Card states a configured context of 65,536 tokens; needs Linux, a CUDA GPU (compute capability 8.0 or higher), C++20 toolchain and the pinned rwkv-rs transformers fork, no trust_remote_code.",
+      "Card notes that its historical conversion checks did not include GPU inference and that local reports are separate from model quality."
+    ]
+  },
+  {
+    "id": "RWKV/RWKV7-G1m-13.3B-20261130",
+    "modality": "text",
+    "quant_available": false,
+    "quick_facts": [
+      "RWKV-7 G1m 13.3B checkpoint dated 2026-11-30, recurrent architecture without attention, published in native Safetensors layout.",
+      "Card states a configured context of 65,536 tokens; needs Linux, a CUDA GPU (compute capability 8.0 or higher), C++20 toolchain and the pinned rwkv-rs transformers fork, no trust_remote_code.",
+      "Card notes that its historical conversion checks did not include GPU inference and that local reports are separate from model quality."
     ]
   }
 ]

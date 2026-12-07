@@ -1,0 +1,14 @@
+name: judge
+params: 8
+kind: decision
+decision_role: guard
+license: other
+context_len: 131072
+modality: text
+release_date: 2026-11-26
+url: https://huggingface.co/northwood-systems/judge
+quick_facts:
+  - "Judge 4B: prompt-injection decision model post-trained from google/gemma-4-E4B-it (card: 4.5B effective, 8B total parameters including embeddings; hf-sync reports 8.0B). Reads P(injection) from the top-20 logprobs of the first token."
+  - Card reports 91.6% average accuracy over four public benchmarks (NotInject, BIPIA test, CyberSecEval indirect, LLMail-Inject held-out) and 94.7% F1 at 0.0% FPR on its own Legal-Inject v1; self-reported. Supports Safe, Review and Surgical Strip policies.
+  - "License is a modified OpenRAIL-M (HF license field: other) with use restrictions; check Attachment A before commercial use. GGUF Q8_0 and Q4_K_M files sit in the same repo."
+quant_available: true

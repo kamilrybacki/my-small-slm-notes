@@ -1,0 +1,14 @@
+name: vInfer-Guard-9B
+params: 9.08
+kind: decision
+decision_role: guard
+license: apache-2.0
+context_len: 262144
+modality: text
+release_date: 2026-11-27
+url: https://huggingface.co/vInfer-ai/vInfer-Guard-9B
+quick_facts:
+  - "Vietnamese and English guardrail decision model tuned from vInfer-Decision-9B: screens user prompts and assistant replies and returns a calibrated probability per safety question in one forward pass, with no generated text."
+  - Accepts custom policy questions in plain language besides the built-in unsafe check; trained on inputs up to 16,384 tokens (conversation and questions together). Card reports F1 values from 87.2 to 97.6 across its benchmarks (self-reported, not verified).
+  - FP8 (Hopper, Blackwell) and NVFP4 (Blackwell) quantized repos exist; they need the patched SGLang build.
+quant_available: true
